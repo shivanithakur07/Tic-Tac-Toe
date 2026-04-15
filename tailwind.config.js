@@ -1,0 +1,18 @@
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        'neon-blue': '#00f3ff',
+        'neon-orange': '#ff5e00',
+      },
+      fontFamily: {
+        teko: ['Teko', 'sans-serif'],
+      }
+    },
+  },
+  plugins: [],
+}
